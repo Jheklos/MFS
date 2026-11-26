@@ -1,0 +1,24 @@
+python3 -m venv myenv 
+source myenv/bin/activate
+
+python lstmParameters.py -dataset LummaStealer_Poda.csv
+
+
+
+Ou com separador diferente:
+
+
+python lstmParameters.py -dataset dataset.csv -sep ","
+
+
+
+└─$ pip install tensorflow
+pip install tf-keras
+pip install numpy
+pip install pandas
+pip install matplotlib
+pip install scikit-learn
+pip install pillow
+pip install seaborn
+pip install ipython
+pip install Jinja2

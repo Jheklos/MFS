@@ -1,0 +1,15 @@
+python3 -m venv myenv 
+source myenv/bin/activate
+
+
+instalar notebook
+
+cat /etc/os-release
+sudo apt-get update
+sudo apt install python3-pip
+
+
+pip install notebook
+
+rodar notebook
+python3 -m notebook

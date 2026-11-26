@@ -1,0 +1,4 @@
+python3 -m venv myenv 
+source myenv/bin/activate
+
+python extract_features_corrigido.py -model resnet -data_benign benign  -data_malware malware

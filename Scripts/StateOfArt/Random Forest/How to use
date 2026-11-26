@@ -1,0 +1,14 @@
+python3 -m venv myenv 
+source myenv/bin/activate
+
+python rfParameters.py  -dataset dataset_malware.csv
+
+
+pip install scikit-learn
+pip install pandas
+pip install Jinja2
+pip install matplotlib
+pip install seaborn
+
+
+
